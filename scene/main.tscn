@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://bfm7aerd8vnjk"]
 
+[ext_resource type="PackedScene" uid="uid://tyxyb8u2ab00" path="res://scene/player.tscn" id="1_itxqv"]
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_h3u5v"]
 size = Vector3(60, 2, 60)
 
@@ -20,3 +22,12 @@ mesh = SubResource("BoxMesh_h3u5v")
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Ground" unique_id=538224765]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 9, 0)
 shadow_enabled = true
+
+[node name="Player" parent="." unique_id=1871450784 instance=ExtResource("1_itxqv")]
+
+[node name="CameraPivot" type="Marker3D" parent="." unique_id=1586032554]
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=639923375]
+transform = Transform3D(1, 0, 0, 0, 0.7071067, 0.7071067, 0, -0.7071067, 0.7071067, 0, 15, 19)
+projection = 1
+size = 19.0
